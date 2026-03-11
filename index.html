@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LockDay - Privacy Policy / 隐私政策</title>
+    <meta name="description" content="LockDay Privacy Policy - Learn how we collect, use, store, and protect your personal information.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #6C5CE7;
+            --primary-light: #A29BFE;
+            --bg: #0F0F1A;
+            --bg-card: #1A1A2E;
+            --bg-card-hover: #1E1E35;
+            --text: #E8E8F0;
+            --text-secondary: #9B9BB0;
+            --text-muted: #6B6B80;
+            --border: rgba(108, 92, 231, 0.15);
+            --accent-blue: #74B9FF;
+            --accent-green: #55EFC4;
+            --accent-red: #FF7675;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(180deg, rgba(108,92,231,0.12) 0%, transparent 100%);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .header .logo {
+            width: 72px; height: 72px;
+            background: linear-gradient(135deg, var(--primary), var(--primary-light));
+            border-radius: 18px;
+            display: inline-flex; align-items: center; justify-content: center;
+            font-size: 32px; margin-bottom: 16px;
+            box-shadow: 0 8px 32px rgba(108,92,231,0.3);
+        }
+
+        .header h1 {
+            font-size: 28px; font-weight: 700;
+            background: linear-gradient(135deg, var(--text) 0%, var(--primary-light) 100%);
+            -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+            margin-bottom: 6px;
+        }
+
+        .header .subtitle {
+            color: var(--text-secondary); font-size: 14px;
+        }
+
+        /* Language Switcher */
+        .lang-switch {
+            display: flex; gap: 4px; justify-content: center;
+            margin-top: 20px;
+        }
+
+        .lang-btn {
+            padding: 8px 20px; border-radius: 20px;
+            border: 1px solid var(--border);
+            background: transparent; color: var(--text-secondary);
+            font-size: 13px; font-weight: 500; cursor: pointer;
+            transition: all 0.25s ease;
+            font-family: inherit;
+        }
+
+        .lang-btn.active {
+            background: var(--primary); color: white;
+            border-color: var(--primary);
+            box-shadow: 0 4px 16px rgba(108,92,231,0.35);
+        }
+
+        .lang-btn:hover:not(.active) {
+            border-color: var(--primary-light);
+            color: var(--text);
+        }
+
+        /* Content */
+        .content {
+            max-width: 720px; margin: 0 auto;
+            padding: 40px 24px 80px;
+        }
+
+        .lang-section { display: none; }
+        .lang-section.active { display: block; }
+
+        .updated {
+            text-align: center; color: var(--text-muted);
+            font-size: 13px; margin-bottom: 40px;
+            padding: 10px 20px;
+            background: rgba(108,92,231,0.06);
+            border-radius: 8px; border: 1px solid var(--border);
+        }
+
+        h2 {
+            font-size: 22px; font-weight: 700;
+            color: var(--text); margin: 48px 0 16px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--border);
+        }
+
+        h2:first-of-type { margin-top: 0; }
+
+        h3 {
+            font-size: 16px; font-weight: 600;
+            color: var(--primary-light); margin: 28px 0 12px;
+        }
+
+        p {
+            color: var(--text-secondary); margin-bottom: 14px;
+            font-size: 14px;
+        }
+
+        ul, ol {
+            padding-left: 20px; margin-bottom: 14px;
+        }
+
+        li {
+            color: var(--text-secondary); font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        li strong {
+            color: var(--text);
+        }
+
+        /* Info Table */
+        .info-table {
+            width: 100%; border-collapse: collapse;
+            margin: 16px 0 24px;
+            font-size: 13px;
+        }
+
+        .info-table th {
+            background: rgba(108,92,231,0.12);
+            color: var(--primary-light);
+            padding: 10px 14px; text-align: left;
+            font-weight: 600; font-size: 12px;
+            text-transform: uppercase; letter-spacing: 0.5px;
+            border-bottom: 2px solid var(--border);
+        }
+
+        .info-table td {
+            padding: 10px 14px; color: var(--text-secondary);
+            border-bottom: 1px solid rgba(255,255,255,0.04);
+        }
+
+        .info-table tr:hover td {
+            background: rgba(108,92,231,0.04);
+        }
+
+        .info-table td strong {
+            color: var(--text); font-weight: 500;
+        }
+
+        /* Not Collect List */
+        .not-collect li::marker { color: var(--accent-red); }
+        .rights-list li::marker { color: var(--accent-green); }
+
+        /* Section Card */
+        .section-card {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 14px; padding: 24px;
+            margin: 20px 0;
+            transition: border-color 0.3s ease;
+        }
+
+        .section-card:hover {
+            border-color: rgba(108,92,231,0.3);
+        }
+
+        .section-card h3 { margin-top: 0; }
+
+        /* Contact */
+        .contact-email {
+            color: var(--primary-light); text-decoration: none;
+            border-bottom: 1px solid rgba(162,155,254,0.3);
+            transition: border-color 0.2s;
+        }
+
+        .contact-email:hover {
+            border-color: var(--primary-light);
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center; padding: 40px 20px;
+            border-top: 1px solid var(--border);
+            color: var(--text-muted); font-size: 12px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .header { padding: 40px 16px 30px; }
+            .header h1 { font-size: 22px; }
+            .content { padding: 30px 16px 60px; }
+            h2 { font-size: 19px; }
+            .info-table { font-size: 12px; }
+            .info-table th, .info-table td { padding: 8px 10px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="header">
+    <div class="logo">🔒</div>
+    <h1>LockDay</h1>
+    <p class="subtitle">Privacy Policy / 隐私政策</p>
+
+    <div class="lang-switch">
+        <button class="lang-btn active" onclick="switchLang('zh')" id="btn-zh">中文</button>
+        <button class="lang-btn" onclick="switchLang('en')" id="btn-en">English</button>
+    </div>
+</div>
+
+<!-- ======================== 中文版 ======================== -->
+<div class="content">
+<div class="lang-section active" id="lang-zh">
+
+    <div class="updated">最后更新日期：2026年3月11日</div>
+
+    <h2>引言</h2>
+    <p>欢迎使用 LockDay（以下简称"本应用"）。我们非常重视您的隐私保护和个人信息安全。本隐私政策旨在向您说明我们如何收集、使用、存储和保护您的个人信息。</p>
+    <p>使用本应用即表示您同意本隐私政策的条款。如果您不同意本政策的任何部分，请停止使用本应用。</p>
+
+    <h2>1. 信息收集</h2>
+
+    <h3>1.1 我们收集和使用的信息</h3>
+    <table class="info-table">
+        <thead><tr><th>信息类型</th><th>用途</th><th>是否可选</th></tr></thead>
+        <tbody>
+            <tr><td><strong>Apple ID 登录信息</strong></td><td>用户身份验证、iCloud 数据同步</td><td>必需</td></tr>
+            <tr><td><strong>待办事项、习惯、番茄钟等用户数据</strong></td><td>提供应用核心功能</td><td>应用自动存储</td></tr>
+            <tr><td><strong>日历数据</strong></td><td>同步待办事项和活动记录到系统日历</td><td>可选（需用户授权）</td></tr>
+            <tr><td><strong>麦克风访问</strong></td><td>录制语音指令，用于 AI 语音助手</td><td>可选（需用户授权）</td></tr>
+            <tr><td><strong>语音识别</strong></td><td>将语音指令转换为文字</td><td>可选（需用户授权）</td></tr>
+            <tr><td><strong>照片库访问</strong></td><td>选择壁纸背景图片、待办记录关联图片</td><td>可选（需用户授权）</td></tr>
+            <tr><td><strong>通知权限</strong></td><td>发送任务提醒、Koko 每日来信通知</td><td>可选（需用户授权）</td></tr>
+        </tbody>
+    </table>
+
+    <h3>1.2 我们不收集的信息</h3>
+    <ul class="not-collect">
+        <li><strong>不收集</strong>您的姓名、电子邮件地址、电话号码等个人联系信息</li>
+        <li><strong>不收集</strong>您的地理位置信息</li>
+        <li><strong>不收集</strong>您的设备唯一标识符（IDFA）用于广告追踪</li>
+        <li><strong>不投放</strong>任何形式的广告</li>
+    </ul>
+
+    <h2>2. 数据存储与同步</h2>
+
+    <div class="section-card">
+        <h3>2.1 本地存储</h3>
+        <p>您的所有数据（待办事项、习惯、番茄钟记录、日程安排等）首先存储在您的设备本地。</p>
+    </div>
+
+    <div class="section-card">
+        <h3>2.2 iCloud 云同步</h3>
+        <p>本应用使用 <strong>Apple iCloud（CloudKit）</strong> 服务在您的多台设备之间同步数据。</p>
+        <ul>
+            <li>您的数据会通过 Apple 的加密通道上传到 iCloud</li>
+            <li>数据存储在 Apple 的服务器上，受 Apple 隐私政策保护</li>
+            <li>同设备登录的 Apple ID 可在 iPhone、iPad 和 Mac 之间自动同步</li>
+            <li>您可以在 iOS/macOS 的"设置 → Apple ID → iCloud"中管理同步选项</li>
+        </ul>
+    </div>
+
+    <div class="section-card">
+        <h3>2.3 数据安全</h3>
+        <ul>
+            <li>iCloud 数据传输和存储均采用 Apple 端到端加密</li>
+            <li>本应用不运营自有服务器，不存储您的数据副本</li>
+            <li>您可以随时通过 iCloud 设置或卸载应用来删除数据</li>
+        </ul>
+    </div>
+
+    <h2>3. AI 语音助手与第三方 API</h2>
+
+    <h3>3.1 AI 服务说明</h3>
+    <p>本应用的 AI 语音助手（Koko）和每日总结功能需要调用第三方 AI 服务。<strong>这些功能需要您自行配置 API Key 后才能使用。</strong></p>
+
+    <h3>3.2 支持的 AI 服务提供商</h3>
+    <table class="info-table">
+        <thead><tr><th>提供商</th><th>用途</th><th>传输的数据</th></tr></thead>
+        <tbody>
+            <tr><td><strong>阿里魔搭社区（ModelScope）</strong></td><td>AI 对话、语音助手</td><td>语音指令文字、待办/习惯上下文</td></tr>
+            <tr><td><strong>DeepSeek</strong></td><td>AI 对话、语音助手</td><td>语音指令文字、待办/习惯上下文</td></tr>
+            <tr><td><strong>OpenAI</strong></td><td>AI 对话、语音助手</td><td>语音指令文字、待办/习惯上下文</td></tr>
+        </tbody>
+    </table>
+
+    <h3>3.3 数据传输说明</h3>
+    <ul>
+        <li><strong>API Key 安全</strong>：您的 API Key 存储在设备本地，并通过 Apple iCloud 键值存储在您的多台设备间同步（传输和存储均受 Apple 加密保护）。API Key 不会上传到我们的服务器</li>
+        <li><strong>传输内容</strong>：当您使用语音助手时，您的语音文字和相关待办/习惯信息会发送到您所选择的 AI 服务提供商</li>
+        <li><strong>第三方隐私</strong>：发送到第三方 AI 服务的数据受该服务提供商的隐私政策约束</li>
+        <li><strong>可选功能</strong>：AI 助手功能完全可选，不配置 API Key 不影响应用的其他核心功能</li>
+    </ul>
+
+    <h2>4. 未成年人保护</h2>
+    <p>本应用适合所有年龄段用户使用。我们不会有意收集未满 14 岁儿童的个人信息。如果您是未成年人，请在家长或监护人的指导下使用本应用。</p>
+
+    <h2>5. 您的权利</h2>
+    <ol class="rights-list">
+        <li><strong>访问权</strong>：您可以在应用内查看所有存储的数据</li>
+        <li><strong>删除权</strong>：您可以在应用设置中删除账户，或通过卸载应用和清除 iCloud 数据来删除所有数据</li>
+        <li><strong>拒绝权</strong>：可在系统设置中随时关闭日历、麦克风、语音识别、照片或通知权限</li>
+        <li><strong>更正权</strong>：您可以在应用内直接修改所有个人信息</li>
+        <li><strong>数据可携带权</strong>：您的数据通过 iCloud 存储，可随 Apple ID 迁移</li>
+    </ol>
+
+    <h2>6. 数据保留</h2>
+    <ul>
+        <li>卸载应用后，本地数据将被删除</li>
+        <li>iCloud 中的数据需在 iCloud 设置中手动删除</li>
+        <li>同步到系统日历的数据需在日历应用中手动删除</li>
+        <li>发送到第三方 AI 服务的数据保留策略请参阅相应服务提供商的政策</li>
+    </ul>
+
+    <h2>7. 隐私政策变更</h2>
+    <p>我们可能会不时更新本隐私政策。变更后的政策将在应用内或本页面公布。如有重大变更，我们会在应用内通知您。继续使用本应用即表示您接受更新后的政策。</p>
+
+    <h2>8. 联系我们</h2>
+    <p>如果您对本隐私政策有任何疑问、意见或建议，请通过以下方式联系我们：</p>
+    <p>📧 <a href="mailto:cedar202510@gmail.com" class="contact-email">cedar202510@gmail.com</a></p>
+
+    <h2>9. 适用法律</h2>
+    <p>本隐私政策的解释和执行适用中华人民共和国相关法律法规。</p>
+
+</div>
+
+<!-- ======================== English ======================== -->
+<div class="lang-section" id="lang-en">
+
+    <div class="updated">Last Updated: March 11, 2026</div>
+
+    <h2>Introduction</h2>
+    <p>Welcome to LockDay (hereinafter referred to as "the App"). We take your privacy and personal information security very seriously. This Privacy Policy explains how we collect, use, store, and protect your personal information.</p>
+    <p>By using the App, you agree to the terms of this Privacy Policy. If you do not agree with any part of this policy, please stop using the App.</p>
+
+    <h2>1. Information We Collect</h2>
+
+    <h3>1.1 Information Collected and Used</h3>
+    <table class="info-table">
+        <thead><tr><th>Information Type</th><th>Purpose</th><th>Optional</th></tr></thead>
+        <tbody>
+            <tr><td><strong>Apple ID Sign-In</strong></td><td>User authentication, iCloud data sync</td><td>Required</td></tr>
+            <tr><td><strong>Todos, Habits, Pomodoro and other user data</strong></td><td>Core app functionality</td><td>Auto stored</td></tr>
+            <tr><td><strong>Calendar Data</strong></td><td>Sync todos and activity records to system calendar</td><td>Optional (requires auth)</td></tr>
+            <tr><td><strong>Microphone Access</strong></td><td>Record voice commands for AI voice assistant</td><td>Optional (requires auth)</td></tr>
+            <tr><td><strong>Speech Recognition</strong></td><td>Convert voice commands to text</td><td>Optional (requires auth)</td></tr>
+            <tr><td><strong>Photo Library Access</strong></td><td>Select wallpaper backgrounds, attach photos to records</td><td>Optional (requires auth)</td></tr>
+            <tr><td><strong>Notifications</strong></td><td>Task reminders, Koko daily summary notifications</td><td>Optional (requires auth)</td></tr>
+        </tbody>
+    </table>
+
+    <h3>1.2 Information We Do Not Collect</h3>
+    <ul class="not-collect">
+        <li>We do <strong>not collect</strong> your name, email address, phone number, or other personal contact information</li>
+        <li>We do <strong>not collect</strong> your geographic location</li>
+        <li>We do <strong>not collect</strong> device identifiers (IDFA) for advertising purposes</li>
+        <li>We do <strong>not display</strong> any advertisements</li>
+    </ul>
+
+    <h2>2. Data Storage and Sync</h2>
+
+    <div class="section-card">
+        <h3>2.1 Local Storage</h3>
+        <p>All your data (todos, habits, pomodoro sessions, schedules, etc.) is primarily stored locally on your device.</p>
+    </div>
+
+    <div class="section-card">
+        <h3>2.2 iCloud Sync</h3>
+        <p>The App uses <strong>Apple iCloud (CloudKit)</strong> to sync data across your devices:</p>
+        <ul>
+            <li>Your data is uploaded to iCloud through Apple's encrypted channels</li>
+            <li>Data is stored on Apple's servers, protected by Apple's privacy policy</li>
+            <li>Data syncs automatically between iPhone, iPad, and Mac signed in with the same Apple ID</li>
+            <li>You can manage sync options in Settings → Apple ID → iCloud</li>
+        </ul>
+    </div>
+
+    <div class="section-card">
+        <h3>2.3 Data Security</h3>
+        <ul>
+            <li>iCloud data transfer and storage use Apple's end-to-end encryption</li>
+            <li>We do not operate our own servers and do not retain copies of your data</li>
+            <li>You can delete your data at any time through iCloud settings or by uninstalling the App</li>
+        </ul>
+    </div>
+
+    <h2>3. AI Voice Assistant and Third-Party APIs</h2>
+
+    <h3>3.1 AI Services</h3>
+    <p>The App's AI voice assistant (Koko) and daily summary features require third-party AI services. <strong>These features require you to configure your own API Key before use.</strong></p>
+
+    <h3>3.2 Supported AI Service Providers</h3>
+    <table class="info-table">
+        <thead><tr><th>Provider</th><th>Purpose</th><th>Data Transmitted</th></tr></thead>
+        <tbody>
+            <tr><td><strong>ModelScope (Alibaba)</strong></td><td>AI chat, voice assistant</td><td>Voice command text, todo/habit context</td></tr>
+            <tr><td><strong>DeepSeek</strong></td><td>AI chat, voice assistant</td><td>Voice command text, todo/habit context</td></tr>
+            <tr><td><strong>OpenAI</strong></td><td>AI chat, voice assistant</td><td>Voice command text, todo/habit context</td></tr>
+        </tbody>
+    </table>
+
+    <h3>3.3 Data Transmission</h3>
+    <ul>
+        <li><strong>API Key Security</strong>: Your API Key is stored locally on your device and synced across your devices via Apple iCloud Key-Value Storage (protected by Apple's built-in encryption in transit and at rest). Your API Key is never uploaded to our servers</li>
+        <li><strong>Transmitted Content</strong>: When using the voice assistant, your transcribed speech and relevant todo/habit information are sent to your chosen AI provider</li>
+        <li><strong>Third-Party Privacy</strong>: Data sent to third-party AI services is subject to that provider's privacy policy</li>
+        <li><strong>Optional Feature</strong>: The AI assistant is entirely optional; not configuring an API Key does not affect other core features</li>
+    </ul>
+
+    <h2>4. Children's Privacy</h2>
+    <p>The App is suitable for users of all ages. We do not knowingly collect personal information from children under 13. If you are a minor, please use the App under the guidance of a parent or guardian.</p>
+
+    <h2>5. Your Rights</h2>
+    <ol class="rights-list">
+        <li><strong>Right to Access</strong>: You can view all stored data within the App</li>
+        <li><strong>Right to Delete</strong>: You can delete your account in the App settings, or uninstall the App and clear iCloud data to delete all data</li>
+        <li><strong>Right to Refuse</strong>: You can disable calendar, microphone, speech recognition, photo, or notification permissions at any time in system settings</li>
+        <li><strong>Right to Correct</strong>: You can directly modify all personal information within the App</li>
+        <li><strong>Right to Data Portability</strong>: Your data is stored via iCloud and can be transferred with your Apple ID</li>
+    </ol>
+
+    <h2>6. Data Retention</h2>
+    <ul>
+        <li>Local data is deleted when the App is uninstalled</li>
+        <li>iCloud data must be manually deleted in iCloud settings</li>
+        <li>Data synced to the system calendar must be manually deleted in the Calendar app</li>
+        <li>Data sent to third-party AI services is subject to the respective provider's retention policy</li>
+    </ul>
+
+    <h2>7. Policy Changes</h2>
+    <p>We may update this Privacy Policy from time to time. Updated policies will be published within the App or on this page. For significant changes, we will notify you within the App. Continued use of the App constitutes acceptance of the updated policy.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>If you have any questions, comments, or suggestions regarding this Privacy Policy, please contact us:</p>
+    <p>📧 <a href="mailto:cedar202510@gmail.com" class="contact-email">cedar202510@gmail.com</a></p>
+
+    <h2>9. Governing Law</h2>
+    <p>This Privacy Policy is governed by the laws of the People's Republic of China.</p>
+
+</div>
+</div>
+
+<div class="footer">
+    <p>LockDay &copy; 2026. All rights reserved.</p>
+</div>
+
+<script>
+function switchLang(lang) {
+    document.querySelectorAll('.lang-section').forEach(el => el.classList.remove('active'));
+    document.querySelectorAll('.lang-btn').forEach(el => el.classList.remove('active'));
+    document.getElementById('lang-' + lang).classList.add('active');
+    document.getElementById('btn-' + lang).classList.add('active');
+    document.documentElement.lang = lang === 'zh' ? 'zh-Hans' : 'en';
+}
+
+// Auto-detect language
+if (navigator.language && !navigator.language.startsWith('zh')) {
+    switchLang('en');
+}
+</script>
+
+</body>
+</html>
